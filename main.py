@@ -3,6 +3,10 @@
 
 Writes the fortune to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output).
 Stdlib only, deterministic: the same line on every run.
+
+Craft note: the line turns on one contrast — the feed waits, a life does
+not — and lands on the one-day-only turn, so the advice reads as a fortune
+about attention, not about the phone in your hand.
 """
 
 import os
